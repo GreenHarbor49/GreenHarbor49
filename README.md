@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm GreenHarbor49
 
-<!--
-**GreenHarbor49/GreenHarbor49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · Trying out new frameworks
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Korean & Czech speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`Python` · `Go & Docker` · `Ruby` · `TypeScript, React & Node.js` · `Kotlin`.
+
+**What do you do?**
+I'm a software engineer. Building one commit at a time. Based in Nagoya.
+
+**What do you do outside of code?**
+Loves football. Trying to keep the plants alive.
